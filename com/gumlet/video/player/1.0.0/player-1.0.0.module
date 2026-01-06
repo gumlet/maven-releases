@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.gumlet.video",
+    "module": "player",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "player-1.0.0.aar",
+          "url": "player-1.0.0.aar",
+          "size": 9031,
+          "sha512": "4fd0332b4a7f322b303bc16ecd8e60c4d05c0e62fb0698dd82d5270988777c569e40aa895ec699a1cc08e95e30105006d3f01ed7f48f0c0b81a3e5f269e9e168",
+          "sha256": "ff73583b9c7c24020f44c3da670e52a123902c37273cd635e6968c490831eec5",
+          "sha1": "0cd509922527ba593a20b9a20b67b8fb02ad8011",
+          "md5": "1b85bc99ab4358a26dd960d34da0d341"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer-dash",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer-hls",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-ui",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-common",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "player-1.0.0.aar",
+          "url": "player-1.0.0.aar",
+          "size": 9031,
+          "sha512": "4fd0332b4a7f322b303bc16ecd8e60c4d05c0e62fb0698dd82d5270988777c569e40aa895ec699a1cc08e95e30105006d3f01ed7f48f0c0b81a3e5f269e9e168",
+          "sha256": "ff73583b9c7c24020f44c3da670e52a123902c37273cd635e6968c490831eec5",
+          "sha1": "0cd509922527ba593a20b9a20b67b8fb02ad8011",
+          "md5": "1b85bc99ab4358a26dd960d34da0d341"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "player-1.0.0-sources.jar",
+          "url": "player-1.0.0-sources.jar",
+          "size": 2868,
+          "sha512": "cc62428895682fddaf1ad0e6b6885bf15e10f403183cc431b0bb19dd8e1681d522eb8b0218d031ce29d92e2e7146c6029e8b007aef2d85ca3e0ba91cfb302634",
+          "sha256": "d4f5c5f2b2c6174955ff7f52d5df4f0b1f4954f6a83864442c9593325457a535",
+          "sha1": "f29249384cb56fca5d64d5d19acb325e513bf895",
+          "md5": "af5f73f46aeeae1a6e99d90972f5fa72"
+        }
+      ]
+    }
+  ]
+}
