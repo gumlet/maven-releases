@@ -1,0 +1,166 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.gumlet.video",
+    "module": "player",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "player-1.1.0.aar",
+          "url": "player-1.1.0.aar",
+          "size": 41710,
+          "sha512": "88dd9bd6ac41800f47ab87734eaf519ee117fc36c45b9947f3039aa966c8b035b5e3e1625da72be2d8c6eec66c4b6cfb448fc641e9cd1b7d500132fbe33a458b",
+          "sha256": "8e667a1f6e29cbfd50eb299ede86725e7c654b7f3557a66785cab9af8e7f94bc",
+          "sha1": "2038c672a498456c8cb06455cbe0f1c7a96dcf7b",
+          "md5": "7aba0514a2ee66e1304b8285a8591bd9"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer-dash",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer-hls",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-ui",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-common",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-datasource",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-database",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "player-1.1.0.aar",
+          "url": "player-1.1.0.aar",
+          "size": 41710,
+          "sha512": "88dd9bd6ac41800f47ab87734eaf519ee117fc36c45b9947f3039aa966c8b035b5e3e1625da72be2d8c6eec66c4b6cfb448fc641e9cd1b7d500132fbe33a458b",
+          "sha256": "8e667a1f6e29cbfd50eb299ede86725e7c654b7f3557a66785cab9af8e7f94bc",
+          "sha1": "2038c672a498456c8cb06455cbe0f1c7a96dcf7b",
+          "md5": "7aba0514a2ee66e1304b8285a8591bd9"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "player-1.1.0-sources.jar",
+          "url": "player-1.1.0-sources.jar",
+          "size": 11308,
+          "sha512": "7e936ac07590d2683bc2c72c124c9a5186935f49bdaae9151a32d2e0d6b08c6d9a4f9f9640c7eb46205830a503a4c8c6fe0763517d0c8a6e55bf5291b4f01514",
+          "sha256": "4a22af3d33a994a121d162ef9ff99079587749660cccc6ebeee2303fc598ebc1",
+          "sha1": "db2dde20d92d38a3e448da7d36f501e0d6d18f2d",
+          "md5": "f51acbf0c2e6c2ba5b5be24683ae5d54"
+        }
+      ]
+    }
+  ]
+}
